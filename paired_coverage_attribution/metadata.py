@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Attribuer une variation de couverture aux entrées communes et nouvelles', 'en': 'Attribute coverage changes to common and new samples', 'es': 'Atribuir cambios de cobertura a muestras comunes y nuevas'}

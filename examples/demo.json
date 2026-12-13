@@ -1,0 +1,22 @@
+{
+  "before": [
+    {
+      "id": "a",
+      "covered": false
+    },
+    {
+      "id": "b",
+      "covered": true
+    }
+  ],
+  "after": [
+    {
+      "id": "a",
+      "covered": true
+    },
+    {
+      "id": "c",
+      "covered": true
+    }
+  ]
+}

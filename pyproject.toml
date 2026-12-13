@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paired-coverage-attribution"
+version = "0.1.0a1"
+description = "FR: Attribuer une variation de couverture aux entrées communes et nouvelles | EN: Attribute coverage changes to common and new samples | ES: Atribuir cambios de cobertura a muestras comunes y nuevas"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+paired-coverage-attribution = "paired_coverage_attribution.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["paired_coverage_attribution*"]
